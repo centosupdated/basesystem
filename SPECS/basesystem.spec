@@ -26,7 +26,7 @@ and it should never be removed.
 %defattr(-,root,root,-)
 
 %changelog
-* Fri Jun 27 2013 Johnny Hughes <johnny@centos.org> - 10.0-7.el7.centos
+* Fri Jun 27 2014 Johnny Hughes <johnny@centos.org> - 10.0-7.el7.centos
 - Roll in CentOS Branding
 
 * Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 10.0-7
