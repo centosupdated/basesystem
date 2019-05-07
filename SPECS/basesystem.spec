@@ -27,10 +27,6 @@ should never be removed.
 %defattr(-,root,root,-)
 
 %changelog
-* Tue May 07 2019 CentOS Sources <bugs@centos.org> - 11-5.el8.centos
-- adjust description
-- adjust summary
-
 * Wed Feb 07 2018 Fedora Release Engineering <releng@fedoraproject.org> - 11-5
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_28_Mass_Rebuild
 
