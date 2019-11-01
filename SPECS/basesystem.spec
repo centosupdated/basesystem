@@ -26,6 +26,10 @@ and it should never be removed.
 %defattr(-,root,root,-)
 
 %changelog
+* Fri Nov 01 2019 CentOS Sources <bugs@centos.org> - 10.0-7.el7.centos
+- adjust description
+- adjust summary
+
 * Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 10.0-7
 - Mass rebuild 2013-12-27
 
