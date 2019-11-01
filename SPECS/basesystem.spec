@@ -1,4 +1,4 @@
-Summary: The skeleton package which defines a simple Red Hat Enterprise Linux system
+Summary: The skeleton package which defines a simple CentOS Linux system
 Name: basesystem
 Version: 10.0
 Release: 7%{?dist}
@@ -9,7 +9,7 @@ BuildRoot: %(mktemp -ud %{_tmppath}/%{name}-%{version}-%{release}-XXXXXX)
 BuildArch: noarch
 
 %description
-Basesystem defines the components of a basic Red Hat Enterprise Linux
+Basesystem defines the components of a basic CentOS Linux
 system (for example, the package installation order to use during
 bootstrapping). Basesystem should be in every installation of a system,
 and it should never be removed.
