@@ -1,4 +1,4 @@
-Summary: The skeleton package which defines a simple CentOS Linux system
+Summary: The skeleton package which defines a simple Red Hat Enterprise Linux system
 Name: basesystem
 Version: 10.0
 Release: 7%{?dist}
@@ -9,7 +9,7 @@ BuildRoot: %(mktemp -ud %{_tmppath}/%{name}-%{version}-%{release}-XXXXXX)
 BuildArch: noarch
 
 %description
-Basesystem defines the components of a basic CentOS Linux
+Basesystem defines the components of a basic Red Hat Enterprise Linux
 system (for example, the package installation order to use during
 bootstrapping). Basesystem should be in every installation of a system,
 and it should never be removed.
@@ -26,10 +26,6 @@ and it should never be removed.
 %defattr(-,root,root,-)
 
 %changelog
-* Fri Nov 01 2019 CentOS Sources <bugs@centos.org> - 10.0-7.el7.centos
-- adjust description
-- adjust summary
-
 * Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 10.0-7
 - Mass rebuild 2013-12-27
 
