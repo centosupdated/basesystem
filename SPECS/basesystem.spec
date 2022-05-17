@@ -23,10 +23,6 @@ should never be removed.
 %files
 
 %changelog
-* Tue May 17 2022 CentOS Sources <bugs@centos.org> - 11-13.el9.centos
-- adjust description
-- adjust summary
-
 * Mon Aug 09 2021 Mohan Boddu <mboddu@redhat.com> - 11-13
 - Rebuilt for IMA sigs, glibc 2.34, aarch64 flags
   Related: rhbz#1991688
